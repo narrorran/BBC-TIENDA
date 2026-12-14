@@ -57,7 +57,8 @@
             <p id="stock-pantalla"></p>
             <button onclick="agregar('pantalla', 'Pantalla', 599)"> AGREGAR AL
               CARRITO </button> </td>
-          <td style="text-align:center;"> <img src="34af427d-13f9-4a14-8f9a-9a0f838d58a5.gif"
+          <td style="text-align:center;"> <img src="34af427d-13f9-4a14-8f9a-9a0f838d58a5.gif"
+
               alt="Pantalla" style="width: 232px; height: 243px;"> </td>
         </tr>
         <!-- MOUSE -->
@@ -83,7 +84,8 @@
             <p id="stock-mouse"></p>
             <span style="font-family: Helvetica,Arial,sans-serif;"><button onclick="agregar('mouse', 'Mouse gaming', 89)">
                 AGREGAR AL CARRITO </button> </span></td>
-          <td style="text-align:center;"> <img src="c13e22fd-0394-4d70-96f2-bce25b6cf86d.gif"
+          <td style="text-align:center;"> <img src="c13e22fd-0394-4d70-96f2-bce25b6cf86d.gif"
+
               alt="Mouse" style="width: 228px; height: 239px;"> </td>
         </tr>
         <!-- IMPRESORA 3D -->
@@ -109,7 +111,8 @@
             <p id="stock-impresora"></p>
             <button onclick="agregar('impresora', 'Impresora 3D', 1299)">
               AGREGAR AL CARRITO </button> </td>
-          <td style="text-align:center;"> <img src="82748f39-4779-4d73-9671-32aba8b82035.gif"
+          <td style="text-align:center;"> <img src="82748f39-4779-4d73-9671-32aba8b82035.gif"
+
               alt="Impresora 3D" style="width: 252px; height: 252px;"> </td>
         </tr>
         <!-- TECLADO -->
