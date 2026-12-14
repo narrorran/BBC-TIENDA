@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>TIENDA</title>
+    <link rel="stylesheet" href="estilos.css">
+  </head>
+  <body> <span style="font-family: Helvetica,Arial,sans-serif;"><!-- LOGO --> </span>
+    <div id="encabezado"><span style="font-family: Helvetica,Arial,sans-serif;">
+      </span>
+      <h1 id="BBC"><span style="font-family: Helvetica,Arial,sans-serif;">BBC</span></h1>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p id="BEYOND"><span style="font-family: Helvetica,Arial,sans-serif;">BIG
+          BLACK COMPUTER</span></p>
+    </div>
+    <!-- MENU -->
+    <table id="menu">
+      <tbody>
+        <tr>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="index.html">INICIO</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="tienda.html">TIENDA</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="carrito.html">CARRITO</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="ingresar.html">INGRESAR</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="nosotros.html">NOSOTROS</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="contacto.html">CONTACTO</a></span></td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"><br>
+    </span>
+    <h2><span style="font-family: Helvetica,Arial,sans-serif;">NUESTROS
+        PRODUCTOS</span></h2>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> </span> <span style="font-family: Helvetica,Arial,sans-serif;">
+    </span><br>
+    <!-- TABLA DE PRODUCTOS -->
+    <table style="width:850px; margin:auto;" border="1">
+      <!-- PANTALLA -->
+      <tbody>
+        <tr>
+          <td style="width:65%; text-align:left; padding:15px;">
+            <h3><span style="font-family: Helvetica,Arial,sans-serif;">PANTALLA</span></h3>
+            <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+            <ul>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Conectores
+                  HDMI 2.1 y DisplayPort 1.2</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Jack de
+                  audio 3.5 mm</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Material:
+                  plástico ABS y base metálica</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Color:
+                  negro</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Compatible
+                  con Windows, macOS y Linux</span></li>
+            </ul>
+            <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+            <p><strong>Precio: S/ 599.00</strong></p>
+            <p id="stock-pantalla"></p>
+            <button onclick="agregar('pantalla', 'Pantalla', 599)"> AGREGAR AL
+              CARRITO </button> </td>
+          <td style="text-align:center;"> <img src="34af427d-13f9-4a14-8f9a-9a0f838d58a5.gif"
+              alt="Pantalla" style="width: 232px; height: 243px;"> </td>
+        </tr>
+        <!-- MOUSE -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3><span style="font-family: Helvetica,Arial,sans-serif;">MOUSE
+                GAMING</span></h3>
+            <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+            <ul>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Conexión
+                  USB</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Sensor
+                  óptico</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Iluminación
+                  RGB</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Diseño
+                  ergonómico</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Compatible
+                  con Windows y Linux</span></li>
+            </ul>
+            <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+            <p><strong>Precio: S/ 89.00</strong></p>
+            <p id="stock-mouse"></p>
+            <span style="font-family: Helvetica,Arial,sans-serif;"><button onclick="agregar('mouse', 'Mouse gaming', 89)">
+                AGREGAR AL CARRITO </button> </span></td>
+          <td style="text-align:center;"> <img src="c13e22fd-0394-4d70-96f2-bce25b6cf86d.gif"
+              alt="Mouse" style="width: 228px; height: 239px;"> </td>
+        </tr>
+        <!-- IMPRESORA 3D -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3><span style="font-family: Helvetica,Arial,sans-serif;">IMPRESORA
+                3D</span></h3>
+            <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+            <ul>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Tecnología
+                  de impresión FDM</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Material
+                  compatible: PLA</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Conexión
+                  USB y tarjeta SD</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Estructura
+                  metálica</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Uso
+                  doméstico y educativo</span></li>
+            </ul>
+            <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+            <p><strong>Precio: S/ 1,299.00</strong></p>
+            <p id="stock-impresora"></p>
+            <button onclick="agregar('impresora', 'Impresora 3D', 1299)">
+              AGREGAR AL CARRITO </button> </td>
+          <td style="text-align:center;"> <img src="82748f39-4779-4d73-9671-32aba8b82035.gif"
+              alt="Impresora 3D" style="width: 252px; height: 252px;"> </td>
+        </tr>
+        <!-- TECLADO -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3>TECLADO MECÁNICO</h3>
+            <ul>
+              <li>Conexión USB</li>
+              <li>Iluminación RGB</li>
+              <li>Interruptores mecánicos</li>
+              <li>Diseño ergonómico</li>
+            </ul>
+            <p><strong>Precio: S/ 149.00</strong></p>
+            <p id="stock-teclado"></p>
+            <button onclick="agregar('teclado', 'Teclado mecánico', 149)">AGREGAR
+              AL CARRITO</button> </td>
+          <td><img src="f0b90ce8-966c-42b2-b5ac-d78b5b4d5616.gif" alt="" style="width: 253px; height: 158px;"></td>
+        </tr>
+        <!-- AUDIFONOS -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3>AUDÍFONOS GAMING</h3>
+            <ul>
+              <li>Sonido estéreo</li>
+              <li>Micrófono integrado</li>
+              <li>Conexión USB</li>
+              <li>Almohadillas acolchadas</li>
+            </ul>
+            <p><strong>Precio: S/ 119.00</strong></p>
+            <p id="stock-audifonos"></p>
+            <button onclick="agregar('audifonos', 'Audífonos gaming', 119)">AGREGAR
+              AL CARRITO</button> </td>
+          <td><img src="6b7f3386-430a-4e30-bc0b-1121b5962ea9.gif" alt="" style="width: 156px; height: 183px;"></td>
+        </tr>
+        <!-- PARLANTES -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3>PARLANTES</h3>
+            <ul>
+              <li>Sonido estéreo</li>
+              <li>Conexión USB</li>
+              <li>Control de volumen</li>
+              <li>Diseño compacto</li>
+            </ul>
+            <p><strong>Precio: S/ 79.00</strong></p>
+            <p id="stock-parlantes"></p>
+            <button onclick="agregar('parlantes', 'Parlantes', 79)">AGREGAR AL
+              CARRITO</button> </td>
+          <td><img src="db481ba0-421c-43b2-85c0-94924d00f062.gif" alt="" style="width: 140px; height: 210px;"></td>
+        </tr>
+        <!-- WEBCAM -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3>WEBCAM HD</h3>
+            <ul>
+              <li>Resolución 1080p</li>
+              <li>Micrófono integrado</li>
+              <li>Conexión USB</li>
+              <li>Compatible con Windows y Linux</li>
+            </ul>
+            <p><strong>Precio: S/ 99.00</strong></p>
+            <p id="stock-webcam"></p>
+            <button onclick="agregar('webcam', 'Webcam HD', 99)">AGREGAR AL
+              CARRITO</button> </td>
+          <td><img src="4357eb48-d033-4d3e-9d35-7d75a67f3c2e.gif" alt="" style="width: 197px; height: 224px;"></td>
+        </tr>
+        <!-- SSD -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3>DISCO SSD 500 GB</h3>
+            <ul>
+              <li>Capacidad de 500 GB</li>
+              <li>Conexión SATA</li>
+              <li>Alta velocidad de lectura</li>
+              <li>Formato 2.5 pulgadas</li>
+            </ul>
+            <p><strong>Precio: S/ 229.00</strong></p>
+            <p id="stock-ssd"></p>
+            <button onclick="agregar('ssd', 'Disco SSD 500 GB', 229)">AGREGAR AL
+              CARRITO</button> </td>
+          <td><img src="be0d0f1e-9e84-4cfa-b580-7b9abaa1d344.gif" alt="" style="width: 255px; height: 242px;"></td>
+        </tr>
+        <!-- DISCO DURO -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3>DISCO DURO 1 TB</h3>
+            <ul>
+              <li>Capacidad de 1 TB</li>
+              <li>Conexión SATA</li>
+              <li>Formato 3.5 pulgadas</li>
+              <li>Almacenamiento interno</li>
+            </ul>
+            <p><strong>Precio: S/ 199.00</strong></p>
+            <p id="stock-disco"></p>
+            <button onclick="agregar('disco', 'Disco duro 1 TB', 199)">AGREGAR
+              AL CARRITO</button> </td>
+          <td><img src="e398eefb-f444-42f4-8c0f-68879c558424.gif" alt=""></td>
+        </tr>
+        <!-- RAM -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3>MEMORIA RAM 16 GB DDR4</h3>
+            <ul>
+              <li>Capacidad de 16 GB</li>
+              <li>Tipo DDR4</li>
+              <li>Alta velocidad</li>
+              <li>Memoria para computadora</li>
+            </ul>
+            <p><strong>Precio: S/ 159.00</strong></p>
+            <p id="stock-ram"></p>
+            <button onclick="agregar('ram', 'Memoria RAM 16 GB DDR4', 159)">AGREGAR
+              AL CARRITO</button> </td>
+          <td><img src="9472e1df-50e3-4397-b9ec-9115c058fe07.gif" alt="" style="width: 155px; height: 192px;"></td>
+        </tr>
+        <!-- PLACA MADRE -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3>PLACA MADRE</h3>
+            <ul>
+              <li>Socket AM4</li>
+              <li>Compatible con DDR4</li>
+              <li>Conectividad USB</li>
+              <li>Formato Micro ATX</li>
+            </ul>
+            <p><strong>Precio: S/ 499.00</strong></p>
+            <p id="stock-placa"></p>
+            <button onclick="agregar('placa', 'Placa madre AM4', 499)">AGREGAR
+              AL CARRITO</button> </td>
+          <td><img src="f33c5d1a-0255-413c-b850-ca2462aedb84.gif" alt=""></td>
+        </tr>
+        <!-- PROCESADOR -->
+        <tr>
+          <td style="text-align:left; padding:15px;">
+            <h3>PROCESADOR AMD RYZEN 5</h3>
+            <ul>
+              <li>Socket AM4</li>
+              <li>6 núcleos</li>
+              <li>12 hilos</li>
+              <li>Procesador para escritorio</li>
+            </ul>
+            <p><strong>Precio: S/ 699.00</strong></p>
+            <p id="stock-procesador"></p>
+            <button onclick="agregar('procesador', 'Procesador AMD Ryzen 5', 699)">AGREGAR
+              AL CARRITO</button> </td>
+          <td><img src="1ead4dfd-dd40-414e-829a-0d3c05ede960.gif" alt=""></td>
+        </tr>
+      </tbody>
+    </table>
+    <br>
+    <p> <a href="carrito.html" style="font-family: Helvetica,Arial,sans-serif;">VER
+        MI CARRITO</a> </p>
+    <br>
+    <br>
+    <h2><span style="font-family: Helvetica,Arial,sans-serif;">COMPROBADOR DE
+        COMPATIBILIDAD</span></h2>
+    <p><img src="530d7617-0ec4-4ba9-a5ef-4b5051f18dca.gif" alt=""></p>
+    <span style="font-family: Helvetica,Arial,sans-serif;">
+    </span>
+    <p><span style="font-family: Helvetica,Arial,sans-serif;">Comprueba si tus
+        componentes son compatibles.</span></p>
+    <span style="font-family: Helvetica,Arial,sans-serif;">
+    </span>
+    <p><span style="font-family: Helvetica,Arial,sans-serif;">PROCESADOR:</span></p>
+    <span style="font-family: Helvetica,Arial,sans-serif;">
+      <select id="procesador">
+        <option value="">Seleccionar</option>
+        <option value="intel1700">Intel LGA1700</option>
+        <option value="amd4">AMD Ryzen AM4</option>
+        <option value="amd5">AMD Ryzen AM5</option>
+      </select>
+    </span>
+    <p><span style="font-family: Helvetica,Arial,sans-serif;">PLACA MADRE:</span></p>
+    <span style="font-family: Helvetica,Arial,sans-serif;">
+      <select id="placa">
+        <option value="">Seleccionar</option>
+        <option value="lga1700">LGA1700 DDR5</option>
+        <option value="am4">AM4 DDR4</option>
+        <option value="am5">AM5 DDR5</option>
+      </select>
+    </span>
+    <p><span style="font-family: Helvetica,Arial,sans-serif;">MEMORIA RAM:</span></p>
+    <span style="font-family: Helvetica,Arial,sans-serif;">
+      <select id="ram">
+        <option value="">Seleccionar</option>
+        <option value="ddr4">DDR4</option>
+        <option value="ddr5">DDR5</option>
+      </select>
+      <br>
+      <br>
+      <button onclick="comprobarCompatibilidad()"> COMPROBAR COMPATIBILIDAD
+      </button></span>
+    <h3 id="resultado"></h3>
+    <!-- PIE DE PAGINA -->
+    <footer>
+      <h2><span style="font-family: Helvetica,Arial,sans-serif;">BBC - BIG BLACK
+          COMPUTER</span></h2>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">La tecnología
+          que impulsa tu potencial.</span></p>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">Ilo, Moquegua -
+          Perú</span></p>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">© 2026 BBC.
+          Todos los derechos reservados.</span></p>
+    </footer>
+    <!-- JAVASCRIPT DEL CARRITO -->
+    <script>
+ 
+function obtenerStock() {
+
+    let stock = JSON.parse(localStorage.getItem("bbcStock")) || {};
+
+    let inicial = {
+        pantalla: 5,
+        mouse: 10,
+        impresora: 3,
+        teclado: 8,
+        audifonos: 8,
+        parlantes: 6,
+        webcam: 5,
+        ssd: 7,
+        disco: 6,
+        ram: 10,
+        placa: 4,
+        procesador: 5
+    };
+
+    for (let producto in inicial) {
+        if (stock[producto] === undefined) {
+            stock[producto] = inicial[producto];
+        }
+    }
+
+    localStorage.setItem("bbcStock", JSON.stringify(stock));
+
+    return stock;
+}
+
+function comprobarCompatibilidad() {
+
+    let procesador = document.getElementById("procesador").value;
+    let placa = document.getElementById("placa").value;
+    let ram = document.getElementById("ram").value;
+
+    let resultado = document.getElementById("resultado");
+
+    if (procesador === "" || placa === "" || ram === "") {
+        resultado.innerHTML = "Selecciona todos los componentes.";
+        return;
+    }
+
+    let socketCorrecto =
+        (procesador === "intel1700" && placa === "lga1700") ||
+        (procesador === "amd4" && placa === "am4") ||
+        (procesador === "amd5" && placa === "am5");
+
+    let ramCorrecta =
+        (placa === "lga1700" && ram === "ddr5") ||
+        (placa === "am4" && ram === "ddr4") ||
+        (placa === "am5" && ram === "ddr5");
+
+    if (socketCorrecto && ramCorrecta) {
+        resultado.innerHTML = "COMPONENTES COMPATIBLES";
+        resultado.style.color = "green";
+    } else {
+        resultado.innerHTML = "COMPONENTES INCOMPATIBLES";
+        resultado.style.color = "red";
+    }
+}
+
+    function mostrarStock() {
+        let stock = obtenerStock();
+
+        document.getElementById("stock-pantalla").innerHTML =
+            "Stock disponible: " + stock.pantalla;
+
+        document.getElementById("stock-mouse").innerHTML =
+            "Stock disponible: " + stock.mouse;
+
+        document.getElementById("stock-impresora").innerHTML =
+            "Stock disponible: " + stock.impresora;
+    }
+
+    function agregar(id, nombre, precio) {
+        let stock = obtenerStock();
+        let carrito = JSON.parse(localStorage.getItem("bbcCarrito")) || [];
+
+        if (stock[id] <= 0) {
+            alert("Producto agotado.");
+            return;
+        }
+
+        carrito.push({
+            id: id,
+            nombre: nombre,
+            precio: precio
+        });
+
+        stock[id]--;
+
+        localStorage.setItem("bbcStock", JSON.stringify(stock));
+        localStorage.setItem("bbcCarrito", JSON.stringify(carrito));
+
+        alert("Producto agregado correctamente.");
+
+        mostrarStock();
+    }
+
+    mostrarStock();
+</script> </body>
+</html>
